@@ -1,10 +1,10 @@
 name: paul-graham
 version: 1.0.0
-type: minds
+type: mind
 description: "Mente cognitiva de Paul Graham — pensamento contrarian, mentoria de founders, e escrita como forma de pensar"
 price: 49.9
 license: MIT
-entry: SKILL.md
+entry: AGENT.md
 tags:
   - startups
   - essays
